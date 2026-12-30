@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#070B18"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="#162447"
+        android:pathData="M18,10h72c4.4,0 8,3.6 8,8v72c0,4.4 -3.6,8 -8,8h-72c-4.4,0 -8,-3.6 -8,-8v-72c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Top Brick Row -->
+    <path
+        android:fillColor="#FF4FA3"
+        android:pathData="M20,24h20v10h-20z" />
+    <path
+        android:fillColor="#FFD447"
+        android:pathData="M44,24h20v10h-20z" />
+    <path
+        android:fillColor="#42F59B"
+        android:pathData="M68,24h20v10h-20z" />
+    <!-- Second Brick Row -->
+    <path
+        android:fillColor="#38E8FF"
+        android:pathData="M20,38h20v10h-20z" />
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M44,38h20v10h-20z" />
+    <path
+        android:fillColor="#FF9E40"
+        android:pathData="M68,38h20v10h-20z" />
+    <!-- Ball -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,58a6,6 0 1,0 0,12a6,6 0 1,0 0,-12z" />
+    <!-- Paddle -->
+    <path
+        android:fillColor="#38E8FF"
+        android:pathData="M30,80h48c2.8,0 5,2.2 5,5s-2.2,5 -5,5h-48c-2.8,0 -5,-2.2 -5,-5s2.2,-5 5,-5z" />
+</vector>
