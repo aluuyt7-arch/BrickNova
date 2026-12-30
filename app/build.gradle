@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+// === CHANGE ONLY THESE VALUES IF YOU WANT ===
+def GAME_APP_ID = "com.bricknova.game"
+def GAME_VERSION_CODE = 1
+def GAME_VERSION_NAME = "1.0"
+// ============================================
+
+android {
+    namespace "com.bricknova.game"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId GAME_APP_ID
+        minSdk 21
+        targetSdk 34
+        versionCode GAME_VERSION_CODE
+        versionName GAME_VERSION_NAME
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+        debug {
+            debuggable true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}
